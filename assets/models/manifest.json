@@ -1,0 +1,252 @@
+[
+  {
+    "file": "c:\\roblox-map\\roblox-Arena Gear\\assets\\models\\01_SmallFantasyTree.glb",
+    "size_bytes": 26108,
+    "parts": 4,
+    "vertices": 534,
+    "triangles": 776,
+    "bbox_min": [
+      -1.1886,
+      0.0,
+      -1.1823
+    ],
+    "bbox_max": [
+      1.1886,
+      3.934,
+      1.1823
+    ],
+    "dimensions": [
+      2.377,
+      3.934,
+      2.365
+    ],
+    "valid": true,
+    "validation_msg": "OK",
+    "label": "01. Small Fantasy Tree"
+  },
+  {
+    "file": "c:\\roblox-map\\roblox-Arena Gear\\assets\\models\\02_LargeFantasyTree.glb",
+    "size_bytes": 48544,
+    "parts": 4,
+    "vertices": 1182,
+    "triangles": 1056,
+    "bbox_min": [
+      -2.0367,
+      0.0,
+      -1.828
+    ],
+    "bbox_max": [
+      2.0367,
+      5.9692,
+      1.828
+    ],
+    "dimensions": [
+      4.073,
+      5.969,
+      3.656
+    ],
+    "valid": true,
+    "validation_msg": "OK",
+    "label": "02. Large Fantasy Tree"
+  },
+  {
+    "file": "c:\\roblox-map\\roblox-Arena Gear\\assets\\models\\03_LowPolyRock.glb",
+    "size_bytes": 52092,
+    "parts": 3,
+    "vertices": 1440,
+    "triangles": 480,
+    "bbox_min": [
+      -1.3979,
+      0.0,
+      -0.9975
+    ],
+    "bbox_max": [
+      1.3979,
+      1.2701,
+      0.9975
+    ],
+    "dimensions": [
+      2.796,
+      1.27,
+      1.995
+    ],
+    "valid": true,
+    "validation_msg": "OK",
+    "label": "03. Low Poly Rock"
+  },
+  {
+    "file": "c:\\roblox-map\\roblox-Arena Gear\\assets\\models\\04_BlueGlowingCrystal.glb",
+    "size_bytes": 56272,
+    "parts": 5,
+    "vertices": 1488,
+    "triangles": 496,
+    "bbox_min": [
+      -1.0347,
+      0.0,
+      -1.0449
+    ],
+    "bbox_max": [
+      1.0347,
+      3.33,
+      1.0449
+    ],
+    "dimensions": [
+      2.069,
+      3.33,
+      2.09
+    ],
+    "valid": true,
+    "validation_msg": "OK",
+    "label": "04. Blue Glowing Crystal"
+  },
+  {
+    "file": "c:\\roblox-map\\roblox-Arena Gear\\assets\\models\\05_PurpleGlowingCrystal.glb",
+    "size_bytes": 58736,
+    "parts": 5,
+    "vertices": 1560,
+    "triangles": 520,
+    "bbox_min": [
+      -1.0347,
+      0.0,
+      -1.0612
+    ],
+    "bbox_max": [
+      1.0347,
+      3.3753,
+      1.0612
+    ],
+    "dimensions": [
+      2.069,
+      3.375,
+      2.122
+    ],
+    "valid": true,
+    "validation_msg": "OK",
+    "label": "05. Purple Glowing Crystal"
+  },
+  {
+    "file": "c:\\roblox-map\\roblox-Arena Gear\\assets\\models\\06_AncientStonePillar.glb",
+    "size_bytes": 79528,
+    "parts": 4,
+    "vertices": 2208,
+    "triangles": 736,
+    "bbox_min": [
+      -0.88,
+      0.0,
+      -0.88
+    ],
+    "bbox_max": [
+      0.88,
+      4.44,
+      0.88
+    ],
+    "dimensions": [
+      1.76,
+      4.44,
+      1.76
+    ],
+    "valid": true,
+    "validation_msg": "OK",
+    "label": "06. Ancient Stone Pillar"
+  },
+  {
+    "file": "c:\\roblox-map\\roblox-Arena Gear\\assets\\models\\07_SmallMushroom.glb",
+    "size_bytes": 21580,
+    "parts": 3,
+    "vertices": 424,
+    "triangles": 776,
+    "bbox_min": [
+      -0.6939,
+      0.0,
+      -0.6078
+    ],
+    "bbox_max": [
+      0.6939,
+      1.0644,
+      0.6078
+    ],
+    "dimensions": [
+      1.388,
+      1.064,
+      1.216
+    ],
+    "valid": true,
+    "validation_msg": "OK",
+    "label": "07. Small Mushroom"
+  },
+  {
+    "file": "c:\\roblox-map\\roblox-Arena Gear\\assets\\models\\08_AncientPortal.glb",
+    "size_bytes": 160732,
+    "parts": 5,
+    "vertices": 4572,
+    "triangles": 1524,
+    "bbox_min": [
+      -2.8,
+      0.0,
+      -0.875
+    ],
+    "bbox_max": [
+      2.8,
+      5.59,
+      0.875
+    ],
+    "dimensions": [
+      5.6,
+      5.59,
+      1.75
+    ],
+    "valid": true,
+    "validation_msg": "OK",
+    "label": "08. Ancient Portal"
+  },
+  {
+    "file": "c:\\roblox-map\\roblox-Arena Gear\\assets\\models\\09_CircularMagicCircle.glb",
+    "size_bytes": 137364,
+    "parts": 3,
+    "vertices": 3936,
+    "triangles": 1312,
+    "bbox_min": [
+      -3.02,
+      0.0,
+      -3.02
+    ],
+    "bbox_max": [
+      3.02,
+      0.078,
+      3.02
+    ],
+    "dimensions": [
+      6.04,
+      0.078,
+      6.04
+    ],
+    "valid": true,
+    "validation_msg": "OK",
+    "label": "09. Circular Magic Circle"
+  },
+  {
+    "file": "c:\\roblox-map\\roblox-Arena Gear\\assets\\models\\10_StoneTileModule.glb",
+    "size_bytes": 51248,
+    "parts": 4,
+    "vertices": 1380,
+    "triangles": 460,
+    "bbox_min": [
+      -2.0,
+      0.0,
+      -2.0
+    ],
+    "bbox_max": [
+      2.0,
+      0.356,
+      2.0
+    ],
+    "dimensions": [
+      4.0,
+      0.356,
+      4.0
+    ],
+    "valid": true,
+    "validation_msg": "OK",
+    "label": "10. Stone Tile Module"
+  }
+]
